@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101615"><meta name="description" content="Play the Harry Potter Trading Card Game, build a deck and keep your card collection.">
+<title>The Duelling Club · Harry Potter TCG</title>
+<link rel="icon" href="assets/crest.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="catalog.js"></script><script defer src="engine.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="#play" aria-label="Harry Potter Trading Card Game home"><img src="assets/crest.svg" alt=""><span><strong>Harry Potter</strong><small>Trading Card Game</small></span></a>
+<nav aria-label="Main navigation"><a href="#play" data-nav="play"><i data-icon="wands"></i>Play</a><a href="#collection" data-nav="collection"><i data-icon="cards"></i>Collection</a><a href="#decks" data-nav="decks"><i data-icon="layers"></i>Deck Builder</a></nav>
+<button data-action="profile" class="profile-link"><i data-icon="users"></i><span id="profile-label">Browser saves</span></button><button class="rule-link" data-action="rules"><i data-icon="book"></i><span>Rulebook</span></button>
+</div></header>
+<main id="main"></main><footer><span>Harry Potter Trading Card Game</span><button class="link" data-action="credits">Card credits</button></footer>
+<dialog id="dialog"></dialog><div id="toast" role="status"></div>
+</body></html>
