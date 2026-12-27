@@ -100,3 +100,11 @@ body:has([data-casting]) :is(header,footer,main > :not(.board)),
 .casting-card img{height:auto;max-height:clamp(200px,32vh,330px);width:100%}
 @media(max-width:760px){.opponent-row:has(.casting-card){grid-template-columns:1fr}.casting-sidebar{grid-template-columns:minmax(0,1fr) minmax(130px,45%)}}
 .deck-life[data-halo]{box-sizing:border-box;padding-inline:5px}
+@media(min-width:761px){.modes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.save-actions{margin-top:18px;flex-wrap:wrap}
+.room-panel{max-width:620px;margin:24px auto;padding:clamp(20px,4vw,40px)}
+.room-panel .field{margin:18px 0}
+.room-panel select,.room-panel input{max-width:100%;width:100%}
+.rankings{width:100%;text-align:left;border-collapse:collapse}
+.rankings td,.rankings th{padding:10px 3px;border-bottom:1px solid #ffffff26}
+#login-error{color:#ffb9a0}

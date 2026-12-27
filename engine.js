@@ -2,9 +2,9 @@
    All game data and pending choices can be saved as JSON between actions. */
 (() => {
   'use strict';
-  const catalog = new Map(window.CATALOG.map(c => [c.id, c]));
+  const catalog = new Map(globalThis.CATALOG.map(c => [c.id, c]));
   const byName = new Map();
-  for (const c of window.CATALOG) if (!byName.has(c.name)) byName.set(c.name, c);
+  for (const c of globalThis.CATALOG) if (!byName.has(c.name)) byName.set(c.name, c);
   const card = id => catalog.get(id);
   const care = 'Care of Magical Creatures';
   const rules = new Map();
@@ -444,5 +444,5 @@
     }
     return list.map(m=>({m,score:score(m)+Math.random()*.2})).sort((a,b)=>b.score-a.score)[0].m;
   }
-  window.HPTCG={supported,starter,generateDeck,validateDeck,create,moves,apply,botMove,power};
+  globalThis.HPTCG={supported,starter,generateDeck,validateDeck,create,moves,apply,botMove,power};
 })();

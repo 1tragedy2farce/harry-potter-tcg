@@ -1,0 +1,17 @@
+{
+  "name": "duelling-club-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "deploy": "wrangler deploy",
+    "test:browser": "node browser-smoke.mjs"
+  },
+  "dependencies": {
+    "jose": "6.3.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1",
+    "wrangler": "4.124.0"
+  }
+}

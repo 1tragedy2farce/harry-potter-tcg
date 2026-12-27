@@ -1,0 +1,22 @@
+{
+  "name": "harry-potter-tcg",
+  "main": "index.js",
+  "compatibility_date": "2026-08-01",
+  "workers_dev": true,
+  "vars": {
+    "SITE": "https://1tragedy2farce.github.io",
+    "FIREBASE_PROJECT": "",
+    "FIREBASE_API_KEY": ""
+  },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "harry-potter-tcg",
+    "database_id": "e263e3af-1ffe-4e41-ab64-72fba1637a56"
+  }],
+  "ratelimits": [{
+    "name": "LIMIT",
+    "namespace_id": "827154",
+    "simple": {"limit": 90, "period": 60}
+  }],
+  "triggers": {"crons":["17 * * * *"]}
+}
