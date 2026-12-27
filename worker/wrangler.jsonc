@@ -5,8 +5,7 @@
   "workers_dev": true,
   "vars": {
     "SITE": "https://1tragedy2farce.github.io",
-    "FIREBASE_PROJECT": "",
-    "FIREBASE_API_KEY": ""
+    "FIREBASE_PROJECT": "harry-potter-tcg"
   },
   "d1_databases": [{
     "binding": "DB",

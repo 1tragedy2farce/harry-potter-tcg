@@ -20,7 +20,7 @@ In `worker/`, use Node 24 or newer and run `npm ci`, `npm test` and `npm run tes
 
 ## Cloud configuration
 
-* Use a Firebase Spark project with a registered web app. Enable email/password and Google in Authentication, select a support email and authorize `1tragedy2farce.github.io`. Set the public web API key and project ID in the Worker's `FIREBASE_API_KEY` and `FIREBASE_PROJECT` variables. Until both are configured, account and room endpoints fail closed. Never use a service account key here.
+* Use a Firebase Spark project with a registered web app. Enable email/password and Google in Authentication, select a support email and authorize `1tragedy2farce.github.io`. Set the project ID in `FIREBASE_PROJECT` in wrangler.jsonc and provision the public web API key with `npx wrangler secret put FIREBASE_API_KEY`. The client receives this Firebase web key from /config. Until both are configured, account and room endpoints fail closed. Never use a service account key here.
 * From `worker/`, authenticate Wrangler to the owning Cloudflare account. Apply migrations with `npx wrangler d1 migrations apply harry-potter-tcg --remote` and deploy with `npm run deploy`. The database binding, allowed site origin, rate limit and hourly cleanup schedule are defined in `wrangler.jsonc`. Worker deployments are separate from GitHub Pages.
 * Stay on Workers Free and Firebase Spark. When quotas run out, cloud services may be unavailable. No automatic paid upgrade or paid fallback is configured.
 
